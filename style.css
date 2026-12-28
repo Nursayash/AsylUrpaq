@@ -58,7 +58,7 @@ h3 { font: 700 27px/1.2 var(--display); }
 .top__phone { display: none; color: var(--navy); font-weight: 800; font-size: 18px; text-decoration: none; white-space: nowrap; }
 
 /* Басты экран */
-.hero { position: relative; overflow: hidden; background: var(--teal); color: #fff; padding: 84px 0 200px; }
+.hero { position: relative; overflow: hidden; background: var(--teal); color: #fff; padding: 84px 0 168px; }
 .hero__grid { display: grid; grid-template-columns: 1fr 1.02fr; gap: 56px; align-items: center; }
 .hero__text p { margin: 22px 0 30px; font-size: 23px; line-height: 1.4; max-width: 25em; }
 .actions { display: flex; flex-wrap: wrap; gap: 14px; }
@@ -90,7 +90,7 @@ h3 { font: 700 27px/1.2 var(--display); }
 .seal strong { position: relative; font: 800 42px/.95 var(--display); }
 
 /* Қиындықтар */
-.check { padding: 112px 0 84px; }
+.check { padding: 24px 0 84px; }
 .check__grid { display: grid; grid-template-columns: 1fr 1fr; gap: 150px; align-items: center; }
 .check__text { order: 2; }
 .check__count { min-height: 1.3em; margin-top: 14px; font: 700 32px/1.2 var(--hand); color: var(--orange-ink); }
@@ -355,7 +355,7 @@ h3 { font: 700 27px/1.2 var(--display); }
   .top__phone { display: block; }
   .brand img { width: 50px; height: auto; }
   .brand__name { font-size: 23px; }
-  .hero { padding: 36px 0 112px; }
+  .hero { padding: 36px 0 96px; }
   .hero__grid, .check__grid, .winter__grid, .care__grid, .faq__grid, .place__grid { grid-template-columns: minmax(0, 1fr); gap: 36px; }
   .hero__grid { gap: 64px; }
   .hero__text p { font-size: 21px; margin: 16px 0 22px; }
@@ -368,7 +368,7 @@ h3 { font: 700 27px/1.2 var(--display); }
   .notebook .seal { width: 128px; height: 128px; top: -56px; right: -14px; }
   .seal span { font-size: 15px; }
   .seal strong { font-size: 34px; }
-  .check { padding: 52px 0 64px; }
+  .check { padding: 8px 0 64px; }
   .check__text { order: 0; }
   .check__text .btn, .check__count { display: none; }
   .squared { padding: 50px 18px 24px; max-width: none; }
@@ -402,16 +402,20 @@ h3 { font: 700 27px/1.2 var(--display); }
   .faq__grid { gap: 12px; }
   .map, .map iframe { min-height: 360px; }
   .winter__call { font-size: 27px; }
-  .creed { padding: 56px 0 72px; }
+  .creed { padding: 84px 0 72px; }
   .tomebook { grid-template-columns: minmax(0, 1fr); }
-  .bit { font-size: 40px; }
-  .bit--1 { --x: 0%; --y: 0px; --fx: 130px; }
-  .bit--5 { --x: 88%; --y: -6px; --fx: -130px; }
-  .bit--2, .bit--6, .bit--3, .bit--4, .bit--7, .bit--8 { display: none; }
+  .bit { font-size: 38px; }
+  .bit--1 { --x: 0%; --y: 14px; --fx: 120px; }
+  .bit--2 { --x: 16%; --y: -36px; --fx: 90px; }
+  .bit--3 { --x: 2%; --y: 98px; --fx: 120px; }
+  .bit--5 { --x: calc(100% - 38px); --y: 10px; --fx: -120px; }
+  .bit--6 { --x: calc(84% - 38px); --y: -38px; --fx: -90px; }
+  .bit--7 { --x: calc(98% - 38px); --y: 98px; --fx: -120px; }
+  .bit--4, .bit--8 { display: none; }
   .form__row { grid-template-columns: minmax(0, 1fr); }
-  .creed__rise { width: 300px; height: 170px; }
-  .creed__rise::before { width: 300px; height: 300px; }
-  .creed__rise img { top: 24px; width: 216px; margin-left: -108px; }
+  .creed__rise { width: 250px; height: 150px; }
+  .creed__rise::before { width: 250px; height: 250px; }
+  .creed__rise img { top: 22px; width: 184px; margin-left: -92px; }
   .leaf { min-height: 0; padding: 34px 20px; }
   .leaf--left { border-radius: 40px 40px 0 0; background: linear-gradient(to top, #cfe0e6, #fff 40px); transform-origin: 50% 100%; }
   .leaf--right { border-radius: 0; background: linear-gradient(to bottom, #cfe0e6, #fff 40px); transform-origin: 50% 0; }
