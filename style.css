@@ -402,15 +402,15 @@ h3 { font: 700 27px/1.2 var(--display); }
   .faq__grid { gap: 12px; }
   .map, .map iframe { min-height: 360px; }
   .winter__call { font-size: 27px; }
-  .creed { padding: 64px 0 72px; }
+  .creed { padding: 88px 0 72px; }
   .tomebook { grid-template-columns: minmax(0, 1fr); }
   .bit { font-size: 38px; }
-  .bit--2 { --x: calc(50% - 89px); --y: -26px; --fx: 90px; }
-  .bit--1 { --x: calc(50% - 146px); --y: 26px; --fx: 120px; }
-  .bit--3 { --x: calc(50% - 169px); --y: 101px; --fx: 120px; }
-  .bit--6 { --x: calc(50% + 51px); --y: -26px; --fx: -90px; }
-  .bit--5 { --x: calc(50% + 108px); --y: 26px; --fx: -120px; }
-  .bit--7 { --x: calc(50% + 131px); --y: 101px; --fx: -120px; }
+  .bit--1 { --x: 1%; --y: -24px; --s: 46px; --fx: 120px; }
+  .bit--2 { --x: 23%; --y: -52px; --s: 34px; --fx: 90px; }
+  .bit--3 { --x: -1%; --y: 92px; --s: 40px; --fx: 120px; }
+  .bit--5 { --x: calc(99% - 46px); --y: -38px; --s: 46px; --fx: -120px; }
+  .bit--6 { --x: calc(74% - 34px); --y: -54px; --s: 34px; --fx: -90px; }
+  .bit--7 { --x: calc(101% - 38px); --y: 74px; --s: 38px; --fx: -120px; }
   .bit--4, .bit--8 { display: none; }
   .form__row { grid-template-columns: minmax(0, 1fr); }
   .creed__rise { width: 250px; height: 150px; }
